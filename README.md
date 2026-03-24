@@ -25,7 +25,6 @@
 ## 🚀 Objectifs Professionnels (2025-2026)
 
 - 🔍 **Stage (3 à 6 mois)** : Dès **Avril 2026**.
-- 🤝 **Contrat de Professionnalisation** : Dès **Septembre 2026** (Rythme 3 sem / 1 sem).
 - 💡 **Avantage Recruteur** : Profil éligible au dispositif **POEI (France Travail)**.
 
 ---
